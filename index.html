@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Olaleye Paul, Tobi — Android Engineer | Kotlin, Jetpack Compose &amp; KMP</title>
+  <meta
+    name="description"
+    content="Portfolio of Olaleye Paul, Tobi — Android Engineer building offline-first mobile applications with Kotlin, Jetpack Compose, Kotlin Multiplatform, and on-device ML &amp; audio DSP."
+  />
+  <meta name="author" content="Olaleye Paul, Tobi" />
+  <link rel="canonical" href="https://toby1907.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://toby1907.github.io/" />
+  <meta property="og:title" content="Olaleye Paul, Tobi — Android Engineer" />
+  <meta
+    property="og:description"
+    content="Native Android apps built with Kotlin, Jetpack Compose, Kotlin Multiplatform, and on-device AI/DSP — featuring StemSolo, Jorie, Str3ky, and BiteBuddy."
+  />
+  <meta property="og:image" content="https://toby1907.github.io/assets/projects/stemsolo-mixer.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Olaleye Paul, Tobi — Android Engineer" />
+  <meta
+    name="twitter:description"
+    content="Native Android apps built with Kotlin, Jetpack Compose, KMP, and on-device AI/audio DSP."
+  />
+
+  <!-- Google Fonts: Bricolage Grotesque, Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Prevent theme flash before first paint -->
+  <script>
+    (function () {
+      var saved = localStorage.getItem("toby-portfolio-theme");
+      if (saved === "dark" || saved === "light") {
+        document.documentElement.setAttribute("data-theme", saved);
+      } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Olaleye Paul, Tobi",
+      "jobTitle": "Android Engineer",
+      "url": "https://toby1907.github.io/",
+      "email": "mailto:olaleyetobi3@gmail.com",
+      "sameAs": [
+        "https://github.com/toby1907",
+        "https://www.linkedin.com/in/olaleye-paul-tobi-6abaa411b/"
+      ],
+      "knowsAbout": [
+        "Android Development",
+        "Kotlin",
+        "Jetpack Compose",
+        "Kotlin Multiplatform",
+        "TensorFlow Lite",
+        "Material Design 3",
+        "Audio DSP"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- =====================================================================
+       Site Header
+       ===================================================================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" id="nav-brand" href="#top" aria-label="Olaleye Paul, Tobi home">
+        <span class="brand-mark" aria-hidden="true">OT</span>
+        <span>Olaleye Tobi</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a id="nav-projects" href="#projects">Projects</a>
+        <a id="nav-engineering" href="#engineering">Engineering</a>
+        <a id="nav-stack" href="#stack">Stack</a>
+        <a id="nav-contact" href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Switch color theme"
+          title="Switch color theme"
+        >
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </button>
+
+        <a
+          class="icon-btn"
+          id="header-github-link"
+          href="https://github.com/toby1907"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub profile"
+          title="GitHub (@toby1907)"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z" />
+          </svg>
+        </a>
+
+        <a class="btn btn-primary btn-sm header-cta" id="header-contact-cta" href="#contact">
+          Get in Touch
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav">
+      <nav class="mobile-nav-list" aria-label="Mobile navigation">
+        <a href="#projects">Projects</a>
+        <a href="#engineering">Engineering</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ===================================================================
+         Hero Section
+         =================================================================== -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="kicker">Android Engineer &middot; Kotlin &amp; Jetpack Compose</p>
+          <h1 class="hero-title" id="hero-heading">
+            Crafting native Android apps that feel effortless.
+          </h1>
+          <p class="hero-lead">
+            I&rsquo;m <strong>Olaleye Paul, Tobi</strong> &mdash; an Android engineer focused on
+            offline-first architecture, tactile Material 3 interfaces, on-device ML &amp; audio DSP,
+            and cross-platform Kotlin Multiplatform systems.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" id="hero-projects-btn" href="#projects">
+              Explore Projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19" />
+                <polyline points="19 12 12 19 5 12" />
+              </svg>
+            </a>
+            <a class="btn btn-secondary" id="hero-email-btn" href="mailto:olaleyetobi3@gmail.com">
+              Email Me
+            </a>
+            <div class="hero-social-inline">
+              <a
+                class="icon-btn"
+                id="hero-github-btn"
+                href="https://github.com/toby1907"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub profile"
+                title="GitHub"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z" />
+                </svg>
+              </a>
+              <a
+                class="icon-btn"
+                id="hero-linkedin-btn"
+                href="https://www.linkedin.com/in/olaleye-paul-tobi-6abaa411b/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn profile"
+                title="LinkedIn"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-proof">
+            <div class="proof-item">
+              <span class="proof-value">Kotlin &amp; Compose</span>
+              <span class="proof-label">Declarative Material 3 UI, Hilt &amp; Room</span>
+            </div>
+            <div class="proof-item">
+              <span class="proof-value">On-Device ML &amp; DSP</span>
+              <span class="proof-label">TFLite XNNPACK &amp; low-latency audio</span>
+            </div>
+            <div class="proof-item">
+              <span class="proof-value">KMP Multiplatform</span>
+              <span class="proof-label">Shared Kotlin across Android, iOS &amp; Web</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Android Flagship Device Stage -->
+        <div class="hero-stage" aria-label="Featured Android application preview">
+          <div class="device-frame">
+            <span class="device-camera" aria-hidden="true"></span>
+            <div class="device-screen">
+              <img
+                id="hero-device-img"
+                src="assets/projects/stemsolo-mixer.jpg"
+                alt="StemSolo 4-stem on-device AI audio mixer on Android"
+                width="320"
+                height="680"
+              />
+            </div>
+          </div>
+
+          <div class="stage-controls">
+            <div class="stage-tabs" role="tablist" aria-label="Switch previewed Android app">
+              <button
+                type="button"
+                class="stage-tab"
+                id="stage-tab-stemsolo"
+                role="tab"
+                aria-selected="true"
+              >
+                01 StemSolo
+              </button>
+              <button
+                type="button"
+                class="stage-tab"
+                id="stage-tab-jorie"
+                role="tab"
+                aria-selected="false"
+              >
+                02 Jorie
+              </button>
+              <button
+                type="button"
+                class="stage-tab"
+                id="stage-tab-str3ky"
+                role="tab"
+                aria-selected="false"
+              >
+                03 Str3ky
+              </button>
+            </div>
+            <div class="stage-caption-row">
+              <p class="stage-caption" id="hero-stage-caption">
+                On-device 4-stem TFLite separation &amp; 8-stage vocal DSP (~28 MB heap).
+              </p>
+              <a class="stage-jump" id="hero-stage-jump" href="#project-stemsolo">
+                View &darr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Featured Projects Showcase
+         =================================================================== -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Selected Work</p>
+            <h2 class="section-title" id="projects-heading">Shipped Android &amp; KMP Projects</h2>
+            <p class="section-subtitle">
+              Real applications engineered from architecture to release &mdash; switch screens
+              inline or inspect the underlying module breakdown.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" id="filter-all" data-filter="all" aria-pressed="true">
+              All (6)
+            </button>
+            <button type="button" class="filter-btn" id="filter-flagship" data-filter="flagship" aria-pressed="false">
+              Flagship Android
+            </button>
+            <button type="button" class="filter-btn" id="filter-kmp" data-filter="kmp" aria-pressed="false">
+              KMP Multiplatform
+            </button>
+            <button type="button" class="filter-btn" id="filter-realtime" data-filter="realtime" aria-pressed="false">
+              Real-Time &amp; API
+            </button>
+          </div>
+        </div>
+
+        <!-- Flagship Case Studies -->
+        <div class="flagship-list">
+          <!-- 01: StemSolo -->
+          <article class="flagship-card reveal" id="project-stemsolo" data-project-cat="flagship">
+            <div class="flagship-visual">
+              <div class="device-frame device-frame--compact">
+                <span class="device-camera" aria-hidden="true"></span>
+                <div class="device-screen">
+                  <img
+                    id="img-stemsolo"
+                    src="assets/projects/stemsolo-mixer.jpg"
+                    alt="StemSolo 4-stem on-device AI audio mixer interface"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <div class="screen-switcher" aria-label="StemSolo engine badge">
+                <span class="screen-pill is-active">Studio Mixer &middot; 4-Stem TFLite</span>
+              </div>
+            </div>
+
+            <div class="flagship-info">
+              <div class="project-meta-row">
+                <span class="project-index">01</span>
+                <span class="project-category">On-Device AI &middot; Audio DSP</span>
+              </div>
+              <h3 class="project-title">StemSolo</h3>
+              <p class="project-tagline">
+                100% Offline AI Stem Separator, Multi-Stem Mixer &amp; Sing-Along Studio
+              </p>
+              <p class="project-desc">
+                Import any local track (MP3, WAV, M4A, FLAC, OGG) and isolate Drums, Bass, Other,
+                and Vocals entirely on-device with zero servers and zero FFmpeg bloat.
+              </p>
+              <ul class="project-highlights">
+                <li>
+                  <strong>Zero-OOM Streaming Pipeline (~28 MB heap):</strong> Native
+                  <code>MediaExtractor</code> + <code>MediaCodec</code> decoding with multi-core
+                  XNNPACK FP32 TFLite inference and sliding overlap-add rings.
+                </li>
+                <li>
+                  <strong>8-Stage Studio Vocal FX &amp; 3-Band Master EQ:</strong> Custom DSP chain
+                  (4-band EQ, 6.8 kHz de-esser, optical compressor, stereo doubler, plate reverb,
+                  sidechain glue) applied identically live and on M4A/WAV export.
+                </li>
+                <li>
+                  <strong>Production System Integration:</strong> Foreground media service with
+                  Android 13&ndash;16 lockscreen controls, synced karaoke lyrics, and 40 JVM unit tests.
+                </li>
+              </ul>
+
+              <div class="tech-tags">
+                <span class="tech-tag">Kotlin</span>
+                <span class="tech-tag">Jetpack Compose</span>
+                <span class="tech-tag">TensorFlow Lite</span>
+                <span class="tech-tag">AudioTrack DSP</span>
+                <span class="tech-tag">MediaCodec</span>
+                <span class="tech-tag">Material 3</span>
+              </div>
+
+              <div class="project-actions">
+                <a
+                  class="btn btn-primary btn-sm"
+                  id="repo-stemsolo"
+                  href="https://github.com/toby1907/StemSolo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View Source on GitHub
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7" />
+                    <polyline points="7 7 17 7 17 17" />
+                  </svg>
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm"
+                  id="arch-stemsolo"
+                  data-open-arch="stemsolo"
+                >
+                  Inspect Architecture
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02: Jorie (VoiceJournal) -->
+          <article class="flagship-card flagship-card--reverse reveal" id="project-jorie" data-project-cat="flagship">
+            <div class="flagship-visual">
+              <div class="device-frame device-frame--compact">
+                <span class="device-camera" aria-hidden="true"></span>
+                <div class="device-screen">
+                  <img
+                    id="img-jorie"
+                    src="assets/projects/jorie-home.png"
+                    alt="Jorie voice and rich-text journal home feed"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <div class="screen-switcher" data-screen-switcher="img-jorie" role="group" aria-label="Switch Jorie screenshots">
+                <button
+                  type="button"
+                  class="screen-pill is-active"
+                  id="jorie-tab-home"
+                  aria-pressed="true"
+                  data-src="assets/projects/jorie-home.png"
+                  data-alt="Jorie home notes feed showing voice duration badges and filters"
+                >
+                  Notes Feed
+                </button>
+                <button
+                  type="button"
+                  class="screen-pill"
+                  id="jorie-tab-editor"
+                  aria-pressed="false"
+                  data-src="assets/projects/jorie-editor.png"
+                  data-alt="Jorie rich-text notebook editor with voice memos"
+                >
+                  Editor
+                </button>
+                <button
+                  type="button"
+                  class="screen-pill"
+                  id="jorie-tab-calendar"
+                  aria-pressed="false"
+                  data-src="assets/projects/jorie-calendar.png"
+                  data-alt="Jorie monthly calendar agenda screen"
+                >
+                  Calendar
+                </button>
+              </div>
+            </div>
+
+            <div class="flagship-info">
+              <div class="project-meta-row">
+                <span class="project-index">02</span>
+                <span class="project-category">Offline-First &middot; Play Store Ready</span>
+              </div>
+              <h3 class="project-title">Jorie (VoiceJournal)</h3>
+              <p class="project-tagline">
+                Private Offline Voice &amp; Rich-Text Notebook for Android
+              </p>
+              <p class="project-desc">
+                Designed around a calm, tactile paper feel, Jorie combines inline voice memo
+                recording with rich-text HTML/Markdown editing, freehand canvas annotation, and
+                zero-cloud local privacy.
+              </p>
+              <ul class="project-highlights">
+                <li>
+                  <strong>Rich Multimedia Entries:</strong> Styled notebook editor with lined/plain
+                  paper, draggable photos, camera capture, and inline 1x&ndash;2x voice playback.
+                </li>
+                <li>
+                  <strong>Privacy &amp; Organization:</strong> PIN lock protection, folders, tags,
+                  visual monthly calendar agenda, and instant full-text search backed by Room.
+                </li>
+                <li>
+                  <strong>Portable Export &amp; Companion Mode:</strong> Export notes to PDF,
+                  Markdown, HTML, TXT, or audio, with an optional offline parallel Bible reader.
+                </li>
+              </ul>
+
+              <div class="tech-tags">
+                <span class="tech-tag">Kotlin</span>
+                <span class="tech-tag">Jetpack Compose</span>
+                <span class="tech-tag">Dagger Hilt</span>
+                <span class="tech-tag">Room</span>
+                <span class="tech-tag">DataStore</span>
+                <span class="tech-tag">MediaRecorder</span>
+              </div>
+
+              <div class="project-actions">
+                <a
+                  class="btn btn-primary btn-sm"
+                  id="repo-jorie"
+                  href="https://github.com/toby1907/VoiceJournal"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View Source on GitHub
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7" />
+                    <polyline points="7 7 17 7 17 17" />
+                  </svg>
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm"
+                  id="arch-jorie"
+                  data-open-arch="jorie"
+                >
+                  Inspect Architecture
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03: Str3ky -->
+          <article class="flagship-card reveal" id="project-str3ky" data-project-cat="flagship">
+            <div class="flagship-visual">
+              <div class="device-frame device-frame--compact">
+                <span class="device-camera" aria-hidden="true"></span>
+                <div class="device-screen">
+                  <img
+                    id="img-str3ky"
+                    src="assets/projects/str3ky-home.jpg"
+                    alt="Str3ky active challenges and daily streak dashboard"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <div class="screen-switcher" data-screen-switcher="img-str3ky" role="group" aria-label="Switch Str3ky screenshots">
+                <button
+                  type="button"
+                  class="screen-pill is-active"
+                  id="str3ky-tab-home"
+                  aria-pressed="true"
+                  data-src="assets/projects/str3ky-home.jpg"
+                  data-alt="Str3ky active challenges and streak dashboard"
+                >
+                  Challenges
+                </button>
+                <button
+                  type="button"
+                  class="screen-pill"
+                  id="str3ky-tab-focus"
+                  aria-pressed="false"
+                  data-src="assets/projects/str3ky-focus.jpg"
+                  data-alt="Str3ky timed deep focus session screen"
+                >
+                  Focus Timer
+                </button>
+                <button
+                  type="button"
+                  class="screen-pill"
+                  id="str3ky-tab-trophies"
+                  aria-pressed="false"
+                  data-src="assets/projects/str3ky-achievements.jpg"
+                  data-alt="Str3ky streak milestones and trophies screen"
+                >
+                  Trophies
+                </button>
+              </div>
+            </div>
+
+            <div class="flagship-info">
+              <div class="project-meta-row">
+                <span class="project-index">03</span>
+                <span class="project-category">Productivity &middot; System Alarms</span>
+              </div>
+              <h3 class="project-title">Str3ky</h3>
+              <p class="project-tagline">
+                Habit Streaks, Timed Focus Sessions &amp; Milestone Achievements
+              </p>
+              <p class="project-desc">
+                Built to turn daily consistency into measurable momentum &mdash; combining
+                structured focus timers, reliable alarm notifications, streak tracking, and
+                gamified achievement milestones.
+              </p>
+              <ul class="project-highlights">
+                <li>
+                  <strong>Reliable Reminder Pipeline:</strong> System-level
+                  <code>BroadcastReceiver</code> alarms and <code>NotificationCompat</code>
+                  channels keep scheduled sessions on track.
+                </li>
+                <li>
+                  <strong>Persistent Analytics:</strong> Room database with clean schema migrations
+                  tracks daily completion rates, longest streaks, and cumulative focus hours.
+                </li>
+                <li>
+                  <strong>Rewarding Feedback:</strong> Jetpack Compose dark UI paired with Lottie
+                  completion animations and milestone trophies (3d, 7d, 30d, 100h).
+                </li>
+              </ul>
+
+              <div class="tech-tags">
+                <span class="tech-tag">Kotlin</span>
+                <span class="tech-tag">Jetpack Compose</span>
+                <span class="tech-tag">Dagger Hilt</span>
+                <span class="tech-tag">Room</span>
+                <span class="tech-tag">BroadcastReceiver</span>
+                <span class="tech-tag">Lottie</span>
+              </div>
+
+              <div class="project-actions">
+                <a
+                  class="btn btn-primary btn-sm"
+                  id="repo-str3ky"
+                  href="https://github.com/toby1907/Str3ky"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View Source on GitHub
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7" />
+                    <polyline points="7 7 17 7 17 17" />
+                  </svg>
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm"
+                  id="arch-str3ky"
+                  data-open-arch="str3ky"
+                >
+                  Inspect Architecture
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Additional Projects Subgrid -->
+        <div class="subgrid-header" id="more-projects-heading">
+          <h3 class="subgrid-title">Cross-Platform, Real-Time &amp; Commerce Builds</h3>
+          <p class="subgrid-note">Kotlin Multiplatform, Firebase streaming, and REST API apps</p>
+        </div>
+
+        <div class="more-projects-grid">
+          <!-- 04: BiteBuddy -->
+          <article class="compact-card reveal" id="project-bitebuddy" data-project-cat="kmp">
+            <div class="compact-preview">
+              <div class="compact-phone">
+                <img
+                  src="assets/projects/bitebuddy-home.jpg"
+                  alt="BiteBuddy Kotlin Multiplatform recipe discovery app"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="compact-body">
+              <div class="project-meta-row">
+                <span class="project-index">04</span>
+                <span class="project-category">KMP &middot; Compose Multiplatform</span>
+              </div>
+              <h3 class="project-title">BiteBuddy</h3>
+              <p class="project-desc">
+                Cross-platform recipe discovery app sharing Compose UI, navigation, Koin DI,
+                networking, and local caching across Android, iOS, Desktop, and Wasm Web.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">KMP</span>
+                <span class="tech-tag">Compose MP</span>
+                <span class="tech-tag">Koin</span>
+                <span class="tech-tag">Clean Arch</span>
+              </div>
+              <div class="compact-links">
+                <button
+                  type="button"
+                  class="text-link"
+                  id="arch-bitebuddy"
+                  data-open-arch="bitebuddy"
+                >
+                  Architecture &rarr;
+                </button>
+                <a
+                  class="text-link text-link--muted"
+                  id="repo-bitebuddy"
+                  href="https://github.com/toby1907/BiteBuddy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub &nearr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05: WhatsappClonei -->
+          <article class="compact-card reveal" id="project-whatsappclonei" data-project-cat="realtime">
+            <div class="compact-preview">
+              <div class="compact-phone">
+                <img
+                  src="assets/projects/whatsapp-home.jpg"
+                  alt="WhatsappClonei real-time messaging home screen"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="compact-body">
+              <div class="project-meta-row">
+                <span class="project-index">05</span>
+                <span class="project-category">Firebase &middot; Media3</span>
+              </div>
+              <h3 class="project-title">WhatsappClonei</h3>
+              <p class="project-desc">
+                Real-time messaging client with phone OTP authentication, live chat sync,
+                24-hour expiring text/photo/video statuses, Media3 ExoPlayer, and Room caching.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">Compose</span>
+                <span class="tech-tag">Firebase</span>
+                <span class="tech-tag">ExoPlayer</span>
+                <span class="tech-tag">Hilt</span>
+              </div>
+              <div class="compact-links">
+                <button
+                  type="button"
+                  class="text-link"
+                  id="arch-whatsappclonei"
+                  data-open-arch="whatsappclonei"
+                >
+                  Screens &amp; Arch &rarr;
+                </button>
+                <a
+                  class="text-link text-link--muted"
+                  id="repo-whatsappclonei"
+                  href="https://github.com/toby1907/WhatsappClonei"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub &nearr;
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 06: OnlineShoppiStor2 -->
+          <article class="compact-card reveal" id="project-onlineshoppi" data-project-cat="realtime">
+            <div class="compact-preview">
+              <div class="compact-phone">
+                <img
+                  src="assets/projects/shoppi-store1.jpg"
+                  alt="OnlineShoppiStor2 mobile e-commerce catalog"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="compact-body">
+              <div class="project-meta-row">
+                <span class="project-index">06</span>
+                <span class="project-category">REST API &middot; E-Commerce</span>
+              </div>
+              <h3 class="project-title">OnlineShoppiStor2</h3>
+              <p class="project-desc">
+                Native Kotlin e-commerce Android app powered by the Timbu Cloud API &mdash;
+                featuring live product catalogs, item detail views, and mobile cart workflows.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">Kotlin</span>
+                <span class="tech-tag">Timbu API</span>
+                <span class="tech-tag">REST</span>
+                <span class="tech-tag">Android</span>
+              </div>
+              <div class="compact-links">
+                <button
+                  type="button"
+                  class="text-link"
+                  id="arch-onlineshoppi"
+                  data-open-arch="onlineshoppi"
+                >
+                  Screens &amp; Arch &rarr;
+                </button>
+                <a
+                  class="text-link text-link--muted"
+                  id="repo-onlineshoppi"
+                  href="https://github.com/toby1907/OnlineShoppiStor2"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub &nearr;
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Engineering Craft & Philosophy
+         =================================================================== -->
+    <section class="section" id="engineering" aria-labelledby="engineering-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">How I Build</p>
+            <h2 class="section-title" id="engineering-heading">Android Engineering Principles</h2>
+            <p class="section-subtitle">
+              Mobile software lives inside tight battery, memory, and connectivity budgets.
+              Every architectural choice prioritizes dependability on real hardware.
+            </p>
+          </div>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar reveal">
+            <span class="pillar-num">01 / PERFORMANCE &amp; MEMORY</span>
+            <h3 class="pillar-title">Offline-First &amp; Zero-OOM Resilience</h3>
+            <p class="pillar-copy">
+              From disk-backed PCM streaming and ~28 MB constant-heap TFLite pipelines to
+              versioned Room databases and local caching, apps stay fast and reliable without
+              assuming constant connectivity or flagship RAM.
+            </p>
+          </div>
+
+          <div class="pillar reveal">
+            <span class="pillar-num">02 / UI &amp; ARCHITECTURE</span>
+            <h3 class="pillar-title">Fluid Compose &amp; Clean Boundaries</h3>
+            <p class="pillar-copy">
+              Unidirectional data flow with Jetpack Compose, Material 3 dynamic design systems,
+              Hilt/Koin dependency graphs, and clean repository boundaries that scale cleanly
+              into Kotlin Multiplatform targets.
+            </p>
+          </div>
+
+          <div class="pillar reveal">
+            <span class="pillar-num">03 / PLATFORM MASTERY</span>
+            <h3 class="pillar-title">Deep Android System Integration</h3>
+            <p class="pillar-copy">
+              Foreground services with Android 13&ndash;16 MediaSession controls, AudioTrack &amp;
+              MediaCodec DSP pipelines, exact BroadcastReceiver alarms, and automated JVM unit
+              test suites covering critical math and data paths.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Technical Stack
+         =================================================================== -->
+    <section class="section" id="stack" aria-labelledby="stack-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Toolkit</p>
+            <h2 class="section-title" id="stack-heading">Technical Stack</h2>
+            <p class="section-subtitle">
+              Primary technologies used across production Android apps, KMP codebases, and
+              supporting backend APIs.
+            </p>
+          </div>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-group reveal">
+            <div class="stack-group-head">
+              <h3 class="stack-group-title">Core Android &amp; UI</h3>
+              <span class="stack-group-tag">PRIMARY</span>
+            </div>
+            <ul class="stack-list">
+              <li class="is-core">Kotlin</li>
+              <li class="is-core">Jetpack Compose</li>
+              <li class="is-core">Material 3</li>
+              <li>Java</li>
+              <li>Android SDK (API 24&ndash;36)</li>
+              <li>Navigation Compose</li>
+              <li>Lottie / Custom Canvas</li>
+            </ul>
+          </div>
+
+          <div class="stack-group reveal">
+            <div class="stack-group-head">
+              <h3 class="stack-group-title">Architecture &amp; Persistence</h3>
+              <span class="stack-group-tag">FOUNDATION</span>
+            </div>
+            <ul class="stack-list">
+              <li class="is-core">MVVM / UDF</li>
+              <li class="is-core">Coroutines &amp; Flow</li>
+              <li class="is-core">Dagger Hilt</li>
+              <li>Clean Architecture</li>
+              <li>Koin DI</li>
+              <li>Room Persistence</li>
+              <li>Jetpack DataStore</li>
+            </ul>
+          </div>
+
+          <div class="stack-group reveal">
+            <div class="stack-group-head">
+              <h3 class="stack-group-title">Multiplatform, ML &amp; Media</h3>
+              <span class="stack-group-tag">SPECIALTY</span>
+            </div>
+            <ul class="stack-list">
+              <li class="is-core">Kotlin Multiplatform (KMP)</li>
+              <li class="is-core">Compose Multiplatform</li>
+              <li class="is-core">TensorFlow Lite (XNNPACK)</li>
+              <li>AudioTrack &amp; DSP</li>
+              <li>MediaCodec / MediaExtractor</li>
+              <li>Media3 / ExoPlayer</li>
+              <li>Foreground Services</li>
+            </ul>
+          </div>
+
+          <div class="stack-group reveal">
+            <div class="stack-group-head">
+              <h3 class="stack-group-title">Backend, Cloud &amp; Tooling</h3>
+              <span class="stack-group-tag">ECOSYSTEM</span>
+            </div>
+            <ul class="stack-list">
+              <li>Firebase Auth &amp; Storage</li>
+              <li>Ktor &amp; REST APIs</li>
+              <li>Python &amp; FastAPI</li>
+              <li>Gradle Kotlin DSL</li>
+              <li>JUnit &amp; JVM Testing</li>
+              <li>Git &amp; GitHub Actions</li>
+              <li>Play Store Release</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Contact Section
+         =================================================================== -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div>
+            <p class="kicker">Get in Touch</p>
+            <h2 class="contact-title" id="contact-heading">
+              Let&rsquo;s build something dependable.
+            </h2>
+            <p class="contact-copy">
+              Open to Android Engineer roles, Kotlin Multiplatform collaborations, and ambitious
+              mobile product builds. Reach out directly by email or connect on GitHub and LinkedIn.
+            </p>
+            <div class="project-actions">
+              <a class="btn btn-primary" id="contact-mailto-btn" href="mailto:olaleyetobi3@gmail.com">
+                Send an Email
+              </a>
+              <a
+                class="btn btn-secondary"
+                id="contact-linkedin-btn"
+                href="https://www.linkedin.com/in/olaleye-paul-tobi-6abaa411b/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Connect on LinkedIn &nearr;
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-channels">
+            <a class="channel-row" href="mailto:olaleyetobi3@gmail.com">
+              <div>
+                <span class="channel-label">Email</span>
+                <span class="channel-value">olaleyetobi3@gmail.com</span>
+              </div>
+              <button
+                type="button"
+                class="copy-chip"
+                id="copy-email-btn"
+                data-email="olaleyetobi3@gmail.com"
+              >
+                Copy
+              </button>
+            </a>
+
+            <a
+              class="channel-row"
+              href="https://github.com/toby1907"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div>
+                <span class="channel-label">GitHub</span>
+                <span class="channel-value">github.com/toby1907</span>
+              </div>
+              <span class="channel-label" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <a
+              class="channel-row"
+              href="https://www.linkedin.com/in/olaleye-paul-tobi-6abaa411b/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div>
+                <span class="channel-label">LinkedIn</span>
+                <span class="channel-value">Olaleye Paul, Tobi</span>
+              </div>
+              <span class="channel-label" aria-hidden="true">&nearr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       Footer
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Olaleye Paul, Tobi. Built with semantic HTML, Vanilla CSS &amp; JS.</span>
+      <div class="footer-links">
+        <a href="https://github.com/toby1907" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/olaleye-paul-tobi-6abaa411b/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       Architecture Deep-Dive Modal
+       ===================================================================== -->
+  <div
+    class="modal-backdrop"
+    id="arch-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    aria-hidden="true"
+  >
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span class="project-category" id="modal-category">Architecture</span>
+          <h3 class="project-title" id="modal-title" style="margin: 0.25rem 0 0;">Project Name</h3>
+        </div>
+        <button
+          type="button"
+          class="icon-btn"
+          id="modal-close-btn"
+          aria-label="Close architecture modal"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-gallery">
+          <div class="device-frame device-frame--compact">
+            <span class="device-camera" aria-hidden="true"></span>
+            <div class="device-screen">
+              <img id="modal-device-img" src="assets/projects/stemsolo-mixer.jpg" alt="Project screenshot" />
+            </div>
+          </div>
+          <div class="screen-switcher" id="modal-screen-switcher"></div>
+        </div>
+
+        <div class="modal-details">
+          <div class="modal-section">
+            <h4>Overview</h4>
+            <p class="project-tagline" id="modal-tagline"></p>
+            <p class="project-desc" id="modal-summary" style="margin-bottom: 0;"></p>
+          </div>
+
+          <div class="modal-section">
+            <h4>Architecture Breakdown</h4>
+            <div class="arch-layers" id="modal-arch-layers"></div>
+          </div>
+
+          <div class="modal-section">
+            <h4>Key Modules &amp; Components</h4>
+            <div class="code-modules" id="modal-modules"></div>
+          </div>
+
+          <div class="modal-section">
+            <h4>Technologies</h4>
+            <div class="tech-tags" id="modal-tech" style="margin-bottom: 1.25rem;"></div>
+            <a
+              class="btn btn-primary btn-sm"
+              id="modal-repo-link"
+              href="https://github.com/toby1907"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Open Repository on GitHub &nearr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/projects-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
