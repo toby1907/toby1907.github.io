@@ -90,6 +90,7 @@
 
       <nav class="nav-links" aria-label="Primary navigation">
         <a id="nav-projects" href="#projects">Projects</a>
+        <a id="nav-experience" href="#experience">Experience</a>
         <a id="nav-engineering" href="#engineering">Engineering</a>
         <a id="nav-stack" href="#stack">Stack</a>
         <a id="nav-contact" href="#contact">Contact</a>
@@ -157,6 +158,7 @@
     <div class="mobile-nav" id="mobile-nav">
       <nav class="mobile-nav-list" aria-label="Mobile navigation">
         <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
         <a href="#engineering">Engineering</a>
         <a href="#stack">Stack</a>
         <a href="#contact">Contact</a>
@@ -189,8 +191,20 @@
                 <polyline points="19 12 12 19 5 12" />
               </svg>
             </a>
-            <a class="btn btn-secondary" id="hero-email-btn" href="mailto:olaleyetobi3@gmail.com">
-              Email Me
+            <a
+              class="btn btn-secondary"
+              id="hero-cv-btn"
+              href="assets/Olaleye_Paul_Tobi_CV.pdf"
+              download="Olaleye_Paul_Tobi_CV.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Download CV
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
             </a>
             <div class="hero-social-inline">
               <a
@@ -797,6 +811,174 @@
     </section>
 
     <!-- ===================================================================
+         Experience & Credentials
+         =================================================================== -->
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Career &amp; Background</p>
+            <h2 class="section-title" id="experience-heading">Experience &amp; Credentials</h2>
+            <p class="section-subtitle">
+              Production Android engineering across logistics, real-time tracking, AI-assisted
+              mobile experiences, and university systems.
+            </p>
+          </div>
+          <a
+            class="btn btn-secondary btn-sm"
+            id="exp-cv-download"
+            href="assets/Olaleye_Paul_Tobi_CV.pdf"
+            download="Olaleye_Paul_Tobi_CV.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Download Full CV (PDF)
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="experience-list">
+          <article class="experience-row reveal" id="exp-shippack">
+            <div class="exp-meta">
+              <span class="exp-period">2026 &ndash; PRESENT</span>
+              <h3 class="exp-company">Shippack</h3>
+              <p class="exp-role">Android Engineer</p>
+              <p class="exp-location">Remote / Nigeria</p>
+            </div>
+            <ul class="exp-bullets">
+              <li>
+                Engineered a logistics and ride-hailing Android app from the ground up using Kotlin,
+                Jetpack Compose, and MVVM, accelerating MVP delivery by <strong>30%</strong> with
+                50+ reusable UI components.
+              </li>
+              <li>
+                Integrated Google Maps and <code>FusedLocationProviderClient</code> for live
+                location tracking and reverse geocoding, improving address-selection accuracy by
+                <strong>40%+</strong>.
+              </li>
+              <li>
+                Built live WebSocket driver tracking with <strong>sub-500ms</strong> trip status
+                updates and Retrofit/Moshi multipart networking that reduced data-parsing crashes
+                by <strong>95%</strong>.
+              </li>
+              <li>
+                Architected state-driven bottom sheets and navigation flows with Compose Navigation,
+                Koin, and StateFlow, cutting UI rendering bottlenecks by <strong>25%</strong> for
+                fluid 60fps interaction.
+              </li>
+            </ul>
+          </article>
+
+          <article class="experience-row reveal" id="exp-intelliverse">
+            <div class="exp-meta">
+              <span class="exp-period">2025</span>
+              <h3 class="exp-company">IntelliVerse</h3>
+              <p class="exp-role">Android AI Developer (Internship)</p>
+              <p class="exp-location">Remote</p>
+            </div>
+            <ul class="exp-bullets">
+              <li>
+                Developed and integrated AI-powered decision-making features and personalized ML
+                recommendations into the <strong>MatterOfChoice</strong> Android app using Kotlin,
+                increasing user session duration by <strong>35%</strong>.
+              </li>
+            </ul>
+          </article>
+
+          <article class="experience-row reveal" id="exp-hng">
+            <div class="exp-meta">
+              <span class="exp-period">2024</span>
+              <h3 class="exp-company">HNG Internship</h3>
+              <p class="exp-role">Android Engineer</p>
+              <p class="exp-location">Nigeria</p>
+            </div>
+            <ul class="exp-bullets">
+              <li>
+                <a href="https://github.com/slowburn-404/Artio" target="_blank" rel="noopener noreferrer">SketchPad</a>
+                &mdash; Collaborated on a Jetpack Compose drawing canvas app, owning chat features
+                and canvas export workflows.
+              </li>
+              <li>
+                <a href="https://github.com/hngx-org/ai-story-completer" target="_blank" rel="noopener noreferrer">Ai-story-completer</a>
+                &mdash; Built OpenAI API integration and interactive Compose UI for collaborative
+                story completion.
+              </li>
+            </ul>
+          </article>
+
+          <article class="experience-row reveal" id="exp-chrisland">
+            <div class="exp-meta">
+              <span class="exp-period">2021</span>
+              <h3 class="exp-company">Chrisland University</h3>
+              <p class="exp-role">System Analyst</p>
+              <p class="exp-location">Ogun State, Nigeria</p>
+            </div>
+            <ul class="exp-bullets">
+              <li>
+                Maintained the university student and staff portal and led onboarding support,
+                reducing portal usage complaints by <strong>~50%</strong>.
+              </li>
+              <li>
+                Partnered with faculty to integrate coursework, grades, and feedback into the
+                portal and LMS, growing adoption by <strong>40%</strong> and student engagement by
+                <strong>20%</strong>.
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="credentials-grid">
+          <div class="credential-card reveal">
+            <div class="stack-group-head">
+              <h3 class="stack-group-title">Education</h3>
+              <span class="stack-group-tag">DEGREE</span>
+            </div>
+            <p class="credential-degree">B.Eng Computer Engineering</p>
+            <p class="credential-school">Federal University of Technology Minna</p>
+            <p class="credential-meta">2014 &ndash; 2019 &middot; Niger State, Nigeria</p>
+          </div>
+
+          <div class="credential-card reveal">
+            <div class="stack-group-head">
+              <h3 class="stack-group-title">Certifications</h3>
+              <span class="stack-group-tag">VERIFIED</span>
+            </div>
+            <ul class="cert-links">
+              <li>
+                <a href="https://drive.google.com/file/d/1c1DOBB7m_Eezo4qVnDkpE8nGRWxxh-yc/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                  <span>GADS 2022 Certificate of Course Completion</span>
+                  <span class="cert-arrow" aria-hidden="true">&nearr;</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://certgo.app/c-3cd86513" target="_blank" rel="noopener noreferrer">
+                  <span>HNG 9 Finalist Certificate</span>
+                  <span class="cert-arrow" aria-hidden="true">&nearr;</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.udacity.com/certificate/TFEKUQLH" target="_blank" rel="noopener noreferrer">
+                  <span>Certified Product Manager (Udacity)</span>
+                  <span class="cert-arrow" aria-hidden="true">&nearr;</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.coursera.org/account/accomplishments/certificate/PGKCPHHJVKS5" target="_blank" rel="noopener noreferrer">
+                  <span>UX Design Certification (Coursera)</span>
+                  <span class="cert-arrow" aria-hidden="true">&nearr;</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
          Engineering Craft & Philosophy
          =================================================================== -->
     <section class="section" id="engineering" aria-labelledby="engineering-heading">
@@ -886,7 +1068,7 @@
             </div>
             <ul class="stack-list">
               <li class="is-core">MVVM / UDF</li>
-              <li class="is-core">Coroutines &amp; Flow</li>
+              <li class="is-core">Coroutines &amp; StateFlow</li>
               <li class="is-core">Dagger Hilt</li>
               <li>Clean Architecture</li>
               <li>Koin DI</li>
@@ -907,23 +1089,23 @@
               <li>AudioTrack &amp; DSP</li>
               <li>MediaCodec / MediaExtractor</li>
               <li>Media3 / ExoPlayer</li>
-              <li>Foreground Services</li>
+              <li>OpenAI API</li>
             </ul>
           </div>
 
           <div class="stack-group reveal">
             <div class="stack-group-head">
-              <h3 class="stack-group-title">Backend, Cloud &amp; Tooling</h3>
+              <h3 class="stack-group-title">Networking, Cloud &amp; Tooling</h3>
               <span class="stack-group-tag">ECOSYSTEM</span>
             </div>
             <ul class="stack-list">
+              <li>Retrofit &amp; Moshi</li>
+              <li>WebSockets &amp; Ktor</li>
+              <li>Google Maps SDK</li>
               <li>Firebase Auth &amp; Storage</li>
-              <li>Ktor &amp; REST APIs</li>
               <li>Python &amp; FastAPI</li>
-              <li>Gradle Kotlin DSL</li>
               <li>JUnit &amp; JVM Testing</li>
-              <li>Git &amp; GitHub Actions</li>
-              <li>Play Store Release</li>
+              <li>Gradle Kotlin DSL &amp; Git</li>
             </ul>
           </div>
         </div>
@@ -943,7 +1125,8 @@
             </h2>
             <p class="contact-copy">
               Open to Android Engineer roles, Kotlin Multiplatform collaborations, and ambitious
-              mobile product builds. Reach out directly by email or connect on GitHub and LinkedIn.
+              mobile product builds. Reach out directly by email, download my CV, or connect on
+              GitHub and LinkedIn.
             </p>
             <div class="project-actions">
               <a class="btn btn-primary" id="contact-mailto-btn" href="mailto:olaleyetobi3@gmail.com">
@@ -951,12 +1134,13 @@
               </a>
               <a
                 class="btn btn-secondary"
-                id="contact-linkedin-btn"
-                href="https://www.linkedin.com/in/olaleye-paul-tobi-6abaa411b/"
+                id="contact-cv-btn"
+                href="assets/Olaleye_Paul_Tobi_CV.pdf"
+                download="Olaleye_Paul_Tobi_CV.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Connect on LinkedIn &nearr;
+                Download CV (PDF)
               </a>
             </div>
           </div>
